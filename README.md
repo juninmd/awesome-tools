@@ -54,6 +54,7 @@ Não é um dump de links: cada item tem URL pública e uma frase dizendo o que r
 | [Frontegg](https://frontegg.com/) | Autenticação e gestão de usuários como serviço. |
 | [Correlation ID in Node.js](https://medium.com/@evgeni.kisel/add-correlation-id-in-node-js-applications-fde759eed5e3) | Como propagar Correlation ID em Node.js. |
 | [MedusaJS](https://www.medusajs.com/#products) | Base de e-commerce open source em Node.js. |
+| [API do TrustComponent VAT Checker](https://docs.trustcomponent.com/api/tax-validation/) | Valida números de IVA em registros oficiais e permite consultas em lote. |
 
 ## Design, mídia & front-end
 

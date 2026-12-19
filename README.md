@@ -63,6 +63,7 @@ Não é um dump de links: cada item tem URL pública e uma frase dizendo o que r
 | [Poet.so](https://poet.so/) | Imagens de posts do Twitter/X e LinkedIn. |
 | [Responsively App](https://responsively.app/) | Testa várias larguras de tela ao mesmo tempo. |
 | [Yellow Brick React Road](https://javascript.plainenglish.io/creating-your-first-portfolio-website-following-the-yellow-brick-react-road-925dadfa1bc1) | Tutorial de portfólio em React. |
+| [SnapShrink](https://snapshrink-tools.pages.dev/) | Ferramentas de imagem no navegador: comprime até um limite em KB, converte WebP, AVIF, JPEG e PNG, redimensiona, recorta, faz foto de passaporte 300/600 DPI e remove EXIF/GPS sem upload. |
 
 ## Aprendizado & estudos
 

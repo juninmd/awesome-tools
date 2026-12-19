@@ -115,11 +115,11 @@ formato dos itens existentes:
 | [ASDF Version Manager](https://asdf-vm.com/) | Múltiplas versões de linguagens e ferramentas via CLI. |
 ```
 
-PRs passam pelo workflow **Validate**. As checagens locais:
+PRs passam pelos workflows **Validate** e **Security Scanning**. As checagens locais:
 
 ```bash
 python -m pip install -r requirements-dev.txt
-pytest tests/test_security.py -v
+pytest tests/ -v
 flake8 tests/ --max-line-length=120 --ignore=E501,W503
 ```
 

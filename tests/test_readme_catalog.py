@@ -3,9 +3,16 @@
 import re
 import unittest
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 README = Path(__file__).parent.parent / "README.md"
 ROW = re.compile(r"^\| \[([^\]]+)\]\(([^)]+)\) \| (.+) \|$")
+TRACKING_PARAMS = {"ref", "source", "fbclid"}
+
+
+def tracking_parameters(url):
+    query = parse_qs(urlsplit(url).query)
+    return sorted(key for key in query if key.startswith("utm_") or key in TRACKING_PARAMS)
 
 
 def catalog_rows():
@@ -25,15 +32,28 @@ class TestCatalog(unittest.TestCase):
 
     def test_links_use_https(self):
         for number, line in catalog_rows():
-            url = ROW.match(line).group(2)
+            match = ROW.match(line)
+            self.assertIsNotNone(match, f"README.md:{number} is not '| [Name](url) | description |'")
+            url = match.group(2)
             self.assertTrue(url.startswith("https://"), f"README.md:{number} uses a non-https link: {url}")
 
     def test_no_duplicate_urls(self):
         seen = {}
         for number, line in catalog_rows():
-            url = ROW.match(line).group(2).rstrip("/").lower()
+            match = ROW.match(line)
+            self.assertIsNotNone(match, f"README.md:{number} is not '| [Name](url) | description |'")
+            url = match.group(2).rstrip("/").lower()
             self.assertNotIn(url, seen, f"README.md:{number} repeats the URL from line {seen.get(url)}")
             seen[url] = number
+
+    def test_links_have_no_tracking_parameters(self):
+        for number, line in catalog_rows():
+            tracking = tracking_parameters(ROW.match(line).group(2))
+            self.assertEqual(tracking, [], f"README.md:{number} uses tracking parameter(s): {tracking}")
+
+    def test_tracking_parameter_detection(self):
+        url = "https://example.com/?utm_source=test&ref=abc&source=feed&fbclid=xyz&ok=1"
+        self.assertEqual(tracking_parameters(url), ["fbclid", "ref", "source", "utm_source"])
 
     def test_catalog_is_not_empty(self):
         self.assertGreater(len(list(catalog_rows())), 30)

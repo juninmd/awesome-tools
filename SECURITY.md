@@ -25,23 +25,18 @@ The repository includes a comprehensive `.gitignore` file that prevents accident
 
 ## Dependency Security
 
-### Automated Updates
+### Dependency Reviews
 
-Dependabot is configured to automatically:
-- Check for dependency updates weekly
-- Open pull requests for security patches
-- Label updates appropriately for easy tracking
+This repository does not configure Dependabot or another automated dependency bot.
+Development dependencies are declared in `requirements-dev.txt` and should be reviewed
+manually when CI dependencies change.
 
 ### Manual Auditing
 
-Run these commands periodically:
+Run this command periodically from the repository root:
 ```bash
-# For npm projects
-npm audit
-npm audit fix
-
-# For pip projects
-pip-audit
+python -m pip install pip-audit
+pip-audit -r requirements-dev.txt
 ```
 
 ## CI/CD Security
@@ -67,8 +62,8 @@ This repository is a curated list of resources and does not run application code
 2. **Cryptographic Failures**: Not applicable
 3. **Injection**: Not applicable
 4. **Insecure Design**: Repository follows secure defaults
-5. **Security Misconfiguration**: Dependencies kept up-to-date via Dependabot
-6. **Vulnerable and Outdated Components**: Automated dependency updates
+5. **Security Misconfiguration**: Repository workflows use explicit least-privilege permissions
+6. **Vulnerable and Outdated Components**: Development dependencies reviewed manually with `pip-audit`
 7. **Identification and Authentication**: Not applicable
 8. **Software and Data Integrity Failures**: Signed commits recommended
 9. **Security Logging and Monitoring**: GitHub's audit logs enabled

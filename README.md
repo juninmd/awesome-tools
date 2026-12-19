@@ -11,11 +11,13 @@ Não é um dump de links: cada item tem URL pública e uma frase dizendo o que r
 
 [![Validate](https://github.com/juninmd/awesome-tools/actions/workflows/central-validate.yml/badge.svg)](https://github.com/juninmd/awesome-tools/actions/workflows/central-validate.yml)
 [![Central Security](https://github.com/juninmd/awesome-tools/actions/workflows/central-security.yml/badge.svg)](https://github.com/juninmd/awesome-tools/actions/workflows/central-security.yml)
+[![Security Scanning](https://github.com/juninmd/awesome-tools/actions/workflows/security.yml/badge.svg)](https://github.com/juninmd/awesome-tools/actions/workflows/security.yml)
 [![SAST](https://github.com/juninmd/awesome-tools/actions/workflows/sast.yml/badge.svg)](https://github.com/juninmd/awesome-tools/actions/workflows/sast.yml)
 
 ## Índice
 
 - [Como a lista é curada](#como-a-lista-é-curada)
+- [Estrutura e testes](#estrutura-e-testes)
 - [Desenvolvimento & produtividade](#desenvolvimento--produtividade)
 - [APIs & backend](#apis--backend)
 - [Design, mídia & front-end](#design-mídia--front-end)
@@ -33,6 +35,19 @@ Não é um dump de links: cada item tem URL pública e uma frase dizendo o que r
 - **URL pública e estável:** link quebrado ou que exige login para ser avaliado fica de fora.
 - **Uma linha basta:** se não dá para explicar em uma frase, o item ainda não está claro.
 - **Sem duplicata e sem link de afiliado:** fica o que tem menos atrito e nenhuma monetização.
+
+## Estrutura e testes
+
+O produto é o próprio `README.md`; não há aplicação executável. Os testes em Python
+(`pytest` + `flake8`) validam o catálogo e a postura de segurança do repositório:
+
+| Caminho | Responsabilidade |
+| :--- | :--- |
+| `README.md` | catálogo curado em tabelas Markdown |
+| `tests/test_readme_catalog.py` | formato das linhas, HTTPS, URLs duplicadas, parâmetros de rastreio e lista não vazia |
+| `tests/test_security.py` | `.gitignore`, varredura de segredos, `SECURITY.md`, pin de Actions por SHA e `AGENTS.md` |
+| `.github/workflows/` | CI e segurança (`central-validate.yml`, `central-security.yml`, `security.yml`, `sast.yml`) |
+| `docs/readme/` | imagens ilustrativas do README (`hero.png` e `catalog.png`) |
 
 ## Desenvolvimento & produtividade
 

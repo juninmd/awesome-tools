@@ -54,6 +54,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | Recurso | Descrição |
 | :--- | :--- |
 | [Linear](https://linear.app) | Projetos e tarefas para times de software. |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Aplicativo de código aberto para macOS e Windows que coordena agentes de IA para planejar e executar tarefas de pesquisa e desenvolvimento. |
 | [Insomnia](https://insomnia.rest/) | Cliente REST e GraphQL para testar APIs. |
 | [Sourcegraph](https://sourcegraph.com/search) | Busca de código em vários repositórios. |
 | [ASDF Version Manager](https://asdf-vm.com/) | Múltiplas versões de linguagens e ferramentas via CLI. |

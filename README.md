@@ -46,7 +46,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | `README.md` | catálogo curado em tabelas Markdown |
 | `tests/test_readme_catalog.py` | formato das linhas, HTTPS, URLs duplicadas, parâmetros de rastreio e lista não vazia |
 | `tests/test_security.py` | `.gitignore`, varredura de segredos, `SECURITY.md`, pin de Actions por SHA e `AGENTS.md` |
-| `.github/workflows/` | CI e segurança (`central-validate.yml`, `central-security.yml`, `security.yml`, `sast.yml`) |
+| `.github/workflows/` | CI e segurança (`central-validate.yml`, `central-security.yml`, `security.yml`, `sast.yml`, `comments-scan.yml`) |
 | `docs/readme/` | imagens ilustrativas do README (`hero.png` e `catalog.png`) |
 
 ## Desenvolvimento & produtividade
@@ -146,6 +146,7 @@ flake8 tests/ --max-line-length=120 --ignore=E501,W503
 | `central-security.yml` | push em `master`, manual | varredura de segurança do reusable |
 | `security.yml` | push/PR em `main`/`master`, manual | TruffleHog, `pytest tests/test_security.py` e `flake8 tests/` |
 | `sast.yml` | push em `main`/`master`, manual | Semgrep, sem bloquear (`fail-semgrep: false`) |
+| `comments-scan.yml` | eventos de issues/comentários/reviews, manual | varredura de segredos em issues, PRs, comentários e reviews (`juninmd/base-actions`) |
 
 ## Imagens
 

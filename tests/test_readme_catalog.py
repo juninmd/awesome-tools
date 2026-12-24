@@ -7,7 +7,7 @@ from urllib.parse import parse_qs, urlsplit
 
 README = Path(__file__).parent.parent / "README.md"
 ROW = re.compile(r"^\| \[([^\]]+)\]\(([^)]+)\) \| (.+) \|$")
-TRACKING_PARAMS = {"ref", "source", "fbclid"}
+TRACKING_PARAMS = {"ref", "source", "fbclid", "gclid", "ocid", "rtc"}  # ocid and rtc: Microsoft Store badges
 
 
 def tracking_parameters(url):
@@ -52,8 +52,8 @@ class TestCatalog(unittest.TestCase):
             self.assertEqual(tracking, [], f"README.md:{number} uses tracking parameter(s): {tracking}")
 
     def test_tracking_parameter_detection(self):
-        url = "https://example.com/?utm_source=test&ref=abc&source=feed&fbclid=xyz&ok=1"
-        self.assertEqual(tracking_parameters(url), ["fbclid", "ref", "source", "utm_source"])
+        url = "https://example.com/?utm_source=test&ref=abc&source=feed&fbclid=xyz&ocid=badge&ok=1"
+        self.assertEqual(tracking_parameters(url), ["fbclid", "ocid", "ref", "source", "utm_source"])
 
     def test_catalog_is_not_empty(self):
         self.assertGreater(len(list(catalog_rows())), 30)

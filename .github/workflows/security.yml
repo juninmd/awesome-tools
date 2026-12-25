@@ -52,7 +52,7 @@ jobs:
           pip install pytest
 
       - name: Run security tests
-        run: pytest tests/test_security.py -v
+        run: pytest tests/ -v
 
   lint:
     name: Code Linting

@@ -123,8 +123,9 @@ Itens que não são ferramentas de desenvolvimento e ficaram do acervo original.
 
 ## Como sugerir uma ferramenta
 
-Abra uma issue ou pull request com **uma linha** na tabela da categoria mais próxima, no
-formato dos itens existentes:
+Use o [formulário de sugestão](https://github.com/juninmd/awesome-tools/issues/new?template=sugerir-ferramenta.yml) ou abra um
+pull request com **uma linha** na tabela da categoria mais próxima. O [CONTRIBUTING.md](CONTRIBUTING.md) diz o que entra e
+o que fica de fora. O formato é o dos itens existentes:
 
 ```markdown
 | [ASDF Version Manager](https://asdf-vm.com/) | Múltiplas versões de linguagens e ferramentas via CLI. |

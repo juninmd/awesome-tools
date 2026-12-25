@@ -47,7 +47,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | `tests/test_readme_catalog.py` | formato das linhas, HTTPS, URLs duplicadas, parâmetros de rastreio e lista não vazia |
 | `tests/test_security.py` | `.gitignore`, varredura de segredos, `SECURITY.md`, pin de Actions por SHA e `AGENTS.md` |
 | `.github/workflows/` | CI e segurança (`central-validate.yml`, `central-security.yml`, `security.yml`, `sast.yml`, `comments-scan.yml`) |
-| `docs/readme/` | imagens ilustrativas do README (`hero.png` e `catalog.png`) |
+| `docs/readme/` | banner ilustrativo do README (`hero.png`) |
 
 ## Desenvolvimento & produtividade
 
@@ -147,18 +147,6 @@ flake8 tests/ --max-line-length=120 --ignore=E501,W503
 | `security.yml` | push/PR em `main`/`master`, manual | TruffleHog, `pytest tests/test_security.py` e `flake8 tests/` |
 | `sast.yml` | push em `main`/`master`, manual | Semgrep, sem bloquear (`fail-semgrep: false`) |
 | `comments-scan.yml` | eventos de issues/comentários/reviews, manual | varredura de segredos em issues, PRs, comentários e reviews (`juninmd/base-actions`) |
-
-## Imagens
-
-> [!NOTE]
-> **Mockups ilustrativos.** As telas abaixo foram geradas em HTML com dados fictícios (Playwright) e não são capturas de uma instalação real.
-
-<p align="center">
-  <img src="docs/readme/catalog.png" alt="Catálogo curado — mockup ilustrativo com dados fictícios" width="100%">
-  <br>
-  <sub>Catálogo curado — dados fictícios.</sub>
-</p>
-
 
 ## Licença
 

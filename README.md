@@ -144,7 +144,7 @@ flake8 tests/ --max-line-length=120 --ignore=E501,W503
 |---|---|---|
 | `central-validate.yml` | pull request | validação do reusable `juninmd/base-actions` |
 | `central-security.yml` | push em `master`, manual | varredura de segurança do reusable |
-| `security.yml` | push/PR em `main`/`master`, manual | TruffleHog, `pytest tests/test_security.py` e `flake8 tests/` |
+| `security.yml` | push/PR em `main`/`master`, manual | TruffleHog, `pytest tests/` (segurança e catálogo) e `flake8 tests/` |
 | `sast.yml` | push em `main`/`master`, manual | Semgrep, sem bloquear (`fail-semgrep: false`) |
 | `comments-scan.yml` | eventos de issues/comentários/reviews, manual | varredura de segredos em issues, PRs, comentários e reviews (`juninmd/base-actions`) |
 

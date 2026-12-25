@@ -1,0 +1,55 @@
+name: Sugerir uma ferramenta
+description: Um item novo para a lista
+title: "Sugestão: "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Nome
+      placeholder: ASDF Version Manager
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Com HTTPS, sem parâmetro de afiliado nem de rastreio.
+      placeholder: https://asdf-vm.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      options:
+        - Desenvolvimento & produtividade
+        - APIs & backend
+        - Design, mídia & front-end
+        - Aprendizado & estudos
+        - Utilitários
+        - Sistema & desktop
+    validations:
+      required: true
+  - type: input
+    id: descricao
+    attributes:
+      label: O que resolve, em uma frase
+      placeholder: Múltiplas versões de linguagens e ferramentas via CLI.
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que merece um lugar na lista?
+      description: Se já existe um item parecido, diga o que este faz melhor.
+    validations:
+      required: true
+  - type: dropdown
+    id: relacao
+    attributes:
+      label: Você trabalha no produto ou é o autor?
+      options:
+        - "Não"
+        - "Sim"
+    validations:
+      required: true

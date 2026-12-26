@@ -57,7 +57,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | [Insomnia](https://insomnia.rest/) | Cliente REST e GraphQL para testar APIs. |
 | [Sourcegraph](https://sourcegraph.com/search) | Busca de código em vários repositórios. |
 | [ASDF Version Manager](https://asdf-vm.com/) | Múltiplas versões de linguagens e ferramentas via CLI. |
-| [Volta](https://volta.sh/) | Versões de ferramentas JavaScript por projeto. |
+| [Volta](https://volta.sh/) | Versões de ferramentas JavaScript por projeto (sem manutenção desde novembro de 2025). |
 | [15 VS Code Shortcuts](https://betterprogramming.pub/15-useful-vscode-shortcuts-to-boost-your-productivity-415de3cb1910) | Atalhos do VS Code para produtividade. |
 | [Prioritize](https://prioritize.songthamtung.com/#) | Priorização de tarefas pela Matriz de Eisenhower. |
 
@@ -99,7 +99,6 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | [Crontab Cronhub](https://crontab.cronhub.io/) | Editor visual de expressões cron. |
 | [Namae](https://namae.dev/) | Disponibilidade de nomes em domínios e redes. |
 | [CodeBeautify](https://codebeautify.org/) | Formata, converte e valida código. |
-| [Myki Password Manager](https://addons.mozilla.org/en-US/firefox/addon/myki-password-manager/) | Senhas no Firefox. |
 
 ## Sistema & desktop
 
@@ -107,8 +106,8 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | :--- | :--- |
 | [Brave Browser](https://brave.com/) | Navegador com bloqueio de anúncios. |
 | [WebCatalog](https://webcatalog.app/) | Sites como apps de desktop. |
-| [Notepads](https://github.com/JasonStein/Notepads) | Editor de texto com abas para Windows. |
-| [ModernFlyouts](https://www.microsoft.com/pt-br/p/modernflyouts-preview/9mt60qv066rp?ocid=badge&rtc=1&activetab=pivot:overviewtab) | Flyouts de volume e brilho do Windows. |
+| [Notepads](https://github.com/0x7c13/Notepads) | Editor de texto com abas para Windows. |
+| [ModernFlyouts](https://apps.microsoft.com/detail/9mt60qv066rp) | Flyouts de volume e brilho do Windows. |
 | [Rainmeter](https://www.rainmeter.net/) | Widgets para a área de trabalho. |
 | [f.lux](https://justgetflux.com/) | Temperatura de cor conforme o horário. |
 

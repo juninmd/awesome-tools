@@ -77,6 +77,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | [Ray.so](https://ray.so/) | Imagens de trechos de código. |
 | [Poet.so](https://poet.so/) | Imagens de posts do Twitter/X e LinkedIn. |
 | [Responsively App](https://responsively.app/) | Testa várias larguras de tela ao mesmo tempo. |
+| [Offline GIF Editor](https://offlinegifeditor.com/) | Editor local de GIF, WebP e APNG no navegador sem envio de arquivos. |
 | [Yellow Brick React Road](https://javascript.plainenglish.io/creating-your-first-portfolio-website-following-the-yellow-brick-react-road-925dadfa1bc1) | Tutorial de portfólio em React. |
 
 ## Aprendizado & estudos

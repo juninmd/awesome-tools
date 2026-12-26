@@ -66,6 +66,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | Recurso | Descrição |
 | :--- | :--- |
 | [EverSQL](https://www.eversql.com/) | Otimização de consultas SQL. |
+| [FairValid](https://fairvalid.com/en/help/api) | API de verificação de emails fornecidos, com conta e 300 créditos gratuitos mensais compartilhados com FairMatch; uso adicional pago. |
 | [Frontegg](https://frontegg.com/) | Autenticação e gestão de usuários como serviço. |
 | [Correlation ID in Node.js](https://medium.com/@evgeni.kisel/add-correlation-id-in-node-js-applications-fde759eed5e3) | Como propagar Correlation ID em Node.js. |
 | [MedusaJS](https://www.medusajs.com/#products) | Base de e-commerce open source em Node.js. |

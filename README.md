@@ -1,6 +1,7 @@
 # Awesome Tools
 
 <p align="center">
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
   <img src="docs/readme/hero.png" alt="Banner ilustrativo do Awesome Tools (mockup com dados fictícios)" width="100%">
 </p>
 

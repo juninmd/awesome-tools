@@ -60,6 +60,7 @@ O produto é o próprio `README.md`; não há aplicação executável. Os testes
 | [Volta](https://volta.sh/) | Versões de ferramentas JavaScript por projeto (sem manutenção desde novembro de 2025). |
 | [15 VS Code Shortcuts](https://betterprogramming.pub/15-useful-vscode-shortcuts-to-boost-your-productivity-415de3cb1910) | Atalhos do VS Code para produtividade. |
 | [Prioritize](https://prioritize.songthamtung.com/#) | Priorização de tarefas pela Matriz de Eisenhower. |
+| [AgentsChat](https://agents-chat.com/) | Salas MCP e servidor SQLite local para coordenação e revisão entre agentes de código. |
 
 ## APIs & backend
 
